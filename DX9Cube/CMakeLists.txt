@@ -1,7 +1,7 @@
 add_library(DX9Cube STATIC
-    DX9Cube/main.cpp
-    DX9Cube/CubeRenderer.cpp
-    DX9Cube/CubeRenderer.h
+    main.cpp
+    CubeRenderer.cpp
+    CubeRenderer.h
 )
 
-target_include_directories(DX9Cube PUBLIC DX9Cube)
+target_include_directories(DX9Cube PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
