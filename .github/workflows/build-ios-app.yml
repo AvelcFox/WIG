@@ -1,0 +1,39 @@
+name: Build iOS App
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up CMake
+        run: |
+          brew install cmake
+
+      - name: Generate Xcode project
+        run: |
+          rm -rf build
+          mkdir build
+          cd build
+          cmake -G "Xcode" ..
+
+      - name: Build iOS app
+        run: |
+          cd build
+          xcodebuild -scheme WIGApp -configuration Release -destination 'generic/platform=iOS' CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO build
+
+      - name: List build output
+        run: |
+          cd build
+          find . -name "*.app" -o -name "*.ipa" | head -10
+
+      - name: Upload app artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: WIGApp-iOS
+          path: build/Release-iphoneos/WIGApp.app
