@@ -16,6 +16,7 @@
 class D3D9VertexBufferMetal : public IDirect3DVertexBuffer9 {
 public:
     D3D9VertexBufferMetal(id<MTLDevice> device, unsigned int length);
+    virtual ~D3D9VertexBufferMetal();
     int Lock(unsigned int OffsetToLock, unsigned int SizeToLock, void** ppbData, unsigned long Flags) override;
     int Unlock() override;
 
@@ -25,6 +26,7 @@ public:
 class D3D9IndexBufferMetal : public IDirect3DIndexBuffer9 {
 public:
     D3D9IndexBufferMetal(id<MTLDevice> device, unsigned int length);
+    virtual ~D3D9IndexBufferMetal();
     int Lock(unsigned int OffsetToLock, unsigned int SizeToLock, void** ppbData, unsigned long Flags) override;
     int Unlock() override;
 
@@ -79,5 +81,6 @@ private:
 
 class D3D9Metal : public IDirect3D9 {
 public:
+    virtual ~D3D9Metal();
     int CreateDevice(unsigned int Adapter, unsigned int DeviceType, void* hFocusWindow, unsigned long BehaviorFlags, D3DPRESENT_PARAMETERS* pPresentationParameters, IDirect3DDevice9** ppReturnedDeviceInterface) override;
 };
