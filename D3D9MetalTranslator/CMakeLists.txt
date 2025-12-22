@@ -1,5 +1,5 @@
 add_library(D3D9MetalTranslator STATIC
-    D3D9MetalTranslator.cpp
+    D3D9MetalTranslator.mm
     D3D9MetalTranslator.h
 )
 
