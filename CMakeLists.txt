@@ -1,5 +1,11 @@
 cmake_minimum_required(VERSION 3.20)
 
+set(CMAKE_SYSTEM_NAME iOS)
+set(CMAKE_OSX_DEPLOYMENT_TARGET 15.0)
+set(CMAKE_OSX_ARCHITECTURES arm64)
+set(CMAKE_OSX_SYSROOT /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk)
+set(CMAKE_SWIFT_COMPILER /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc)
+
 project(WIGApp LANGUAGES CXX OBJCXX SWIFT)
 
 # === Подпроекты ===
