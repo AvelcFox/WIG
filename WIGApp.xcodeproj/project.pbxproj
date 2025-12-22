@@ -1,0 +1,1243 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		DADE6BEA6D54E5F305ACD406 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = FD0FBD9292AD4D03883756DF /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				749EBFDEBC572CCFE60EF4BA /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		DE37DB3471CF9FCE0D1D6559 /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 825948F5C53C4D9FB2A248E2 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				D0911B3BA6E85AA7EDF0358A /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				AF92652B6B3442E98B07B0A2 /* PBXTargetDependency */,
+				BA790936D95E463D9F156AA6 /* PBXTargetDependency */,
+				3999CD6FE6EA4CA69E005806 /* PBXTargetDependency */,
+				9EB6F7EC914A42288652CDFC /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		02B609422458499E8E1156BE /* /Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/CMakeFiles/D3D9MetalTranslator.dir/Info.plist */ = {isa = PBXBuildFile; fileRef = EB08EAEF475C4588ADD907FB /* /Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/CMakeFiles/D3D9MetalTranslator.dir/Info.plist */; };
+		088450BB1BA148538B94F873 /* /Users/runner/work/WIG/WIG/DX9Cube/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = E644CECFAE57428C916B5957 /* /Users/runner/work/WIG/WIG/DX9Cube/CMakeLists.txt */; };
+		11280D000AAD4204AE2F2B9D /* /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp-CMakeForceLinker.cxx */ = {isa = PBXBuildFile; fileRef = 3BCD58E39B724ACE96281B17 /* /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp-CMakeForceLinker.cxx */; settings = {COMPILER_FLAGS = "-x 'c++'"; }; };
+		2C33EF47380A4B0B805138B3 /* /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp.dir/Info.plist */ = {isa = PBXBuildFile; fileRef = 210EDB904293494DBCC2C3B5 /* /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp.dir/Info.plist */; };
+		3EAF89D2718E4D558B88DA57 /* /Users/runner/work/WIG/WIG/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 6EF91FAC25C744F599A77F3C /* /Users/runner/work/WIG/WIG/CMakeLists.txt */; };
+		40233AE5245D43FE9C714D30 /* /Users/runner/work/WIG/WIG/WIGApp/Info.plist */ = {isa = PBXBuildFile; fileRef = 04A67F6A836447CBBA89D8B2 /* /Users/runner/work/WIG/WIG/WIGApp/Info.plist */; };
+		4035033E9FFE4B1D8919E161 /* /Users/runner/work/WIG/WIG/WIGApp/AppDelegate.swift */ = {isa = PBXBuildFile; fileRef = FFBEF82EA4854B459E2DFE3B /* /Users/runner/work/WIG/WIG/WIGApp/AppDelegate.swift */; };
+		4D9FC0EEDFF34F9798326353 /* /Users/runner/work/WIG/WIG/WIGApp/WIG-Bridging-Header.h */ = {isa = PBXBuildFile; fileRef = 81A0C773620E4153AC6FEC54 /* /Users/runner/work/WIG/WIG/WIGApp/WIG-Bridging-Header.h */; };
+		65419ACF246A4DEA85F5F79A /* /Users/runner/work/WIG/WIG/DX9Cube/DX9Cube.cpp */ = {isa = PBXBuildFile; fileRef = 97211FE6D2B94A05AECE7D54 /* /Users/runner/work/WIG/WIG/DX9Cube/DX9Cube.cpp */; };
+		7A35A222B4A946248787002E /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/D3D9MetalTranslator.cpp */ = {isa = PBXBuildFile; fileRef = 9E88CAE9BE0E4DD79E261A6A /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/D3D9MetalTranslator.cpp */; };
+		B30D57BDEDA0404B91062F7F /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/D3D9MetalTranslator.h */ = {isa = PBXBuildFile; fileRef = 4930A6FBFC1A4FFA8A1E2748 /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/D3D9MetalTranslator.h */; };
+		C957B02086B14285B8A6967D /* /Users/runner/work/WIG/WIG/DX9Cube/DX9Cube.h */ = {isa = PBXBuildFile; fileRef = FDE9889F01224766B0347A40 /* /Users/runner/work/WIG/WIG/DX9Cube/DX9Cube.h */; };
+		D3899F68C0BD4129A0D9208F /* /Users/runner/work/WIG/WIG/build/DX9Cube/CMakeFiles/DX9Cube.dir/Info.plist */ = {isa = PBXBuildFile; fileRef = 0659BE51E1C9467F8A7DB635 /* /Users/runner/work/WIG/WIG/build/DX9Cube/CMakeFiles/DX9Cube.dir/Info.plist */; };
+		E8081E8354B649299ECA212B /* /Users/runner/work/WIG/WIG/WIGApp/Base.lproj/Main.storyboard */ = {isa = PBXBuildFile; fileRef = 902143CBB300462BBA1590FE /* /Users/runner/work/WIG/WIG/WIGApp/Base.lproj/Main.storyboard */; };
+		F698196290BA4AB5806DF5CB /* /Users/runner/work/WIG/WIG/WIGApp/ViewController.swift */ = {isa = PBXBuildFile; fileRef = 2BF2948DB96D467A837C2B62 /* /Users/runner/work/WIG/WIG/WIGApp/ViewController.swift */; };
+		F7F004DB29C0428EBC037E0E /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 070F54B5FD42422BBB69A1B2 /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/CMakeLists.txt */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		3185CD4AB7204CB2A9BF5467 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		65EE7D515E1543DD90EAE6B0 /* Release */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Release;
+		};
+		89574D626A9E4F4A8FA19F21 /* RelWithDebInfo */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = RelWithDebInfo;
+		};
+		A08D931F4EBC451A8607E9F7 /* MinSizeRel */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = MinSizeRel;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		17F0F5960775423D9F348659 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9EF48711BE748589C6712E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DADE6BEA6D54E5F305ACD406;
+			remoteInfo = ZERO_CHECK;
+		};
+		4E21DD6E444A47E0957514E7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9EF48711BE748589C6712E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D9C05FFA1E61243195622BA8;
+			remoteInfo = D3D9MetalTranslator;
+		};
+		5BF8406EF72B49A49ADA03EB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9EF48711BE748589C6712E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DADE6BEA6D54E5F305ACD406;
+			remoteInfo = ZERO_CHECK;
+		};
+		63D64AE9CC1944CE951C092C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9EF48711BE748589C6712E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D9C05FFA1E61243195622BA8;
+			remoteInfo = D3D9MetalTranslator;
+		};
+		7C956438E2494563B23965F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9EF48711BE748589C6712E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0372F120D6678F051B142498;
+			remoteInfo = DX9Cube;
+		};
+		9DBA1647BBBE4BF9BC0AE223 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9EF48711BE748589C6712E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0372F120D6678F051B142498;
+			remoteInfo = DX9Cube;
+		};
+		B9EBEE8E6F844B2AACC1D323 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9EF48711BE748589C6712E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DADE6BEA6D54E5F305ACD406;
+			remoteInfo = ZERO_CHECK;
+		};
+		E8857E2172674242BC1EF63B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9EF48711BE748589C6712E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC857F98A52C74B9856D35BD;
+			remoteInfo = WIGApp;
+		};
+		F0BDFFACE6D744D59012BEC0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9EF48711BE748589C6712E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DADE6BEA6D54E5F305ACD406;
+			remoteInfo = ZERO_CHECK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04A67F6A836447CBBA89D8B2 /* /Users/runner/work/WIG/WIG/WIGApp/Info.plist */ = {isa = PBXFileReference; explicitFileType = sourcecode.text.plist; fileEncoding = 4; name = Info.plist; path = WIGApp/Info.plist; sourceTree = SOURCE_ROOT; };
+		0659BE51E1C9467F8A7DB635 /* /Users/runner/work/WIG/WIG/build/DX9Cube/CMakeFiles/DX9Cube.dir/Info.plist */ = {isa = PBXFileReference; explicitFileType = sourcecode.text.plist; fileEncoding = 4; name = Info.plist; path = build/DX9Cube/CMakeFiles/DX9Cube.dir/Info.plist; sourceTree = SOURCE_ROOT; };
+		070F54B5FD42422BBB69A1B2 /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = D3D9MetalTranslator/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		210EDB904293494DBCC2C3B5 /* /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp.dir/Info.plist */ = {isa = PBXFileReference; explicitFileType = sourcecode.text.plist; fileEncoding = 4; name = Info.plist; path = build/CMakeFiles/WIGApp.dir/Info.plist; sourceTree = SOURCE_ROOT; };
+		2BF2948DB96D467A837C2B62 /* /Users/runner/work/WIG/WIG/WIGApp/ViewController.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; fileEncoding = 4; name = ViewController.swift; path = WIGApp/ViewController.swift; sourceTree = SOURCE_ROOT; };
+		3BCD58E39B724ACE96281B17 /* /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp-CMakeForceLinker.cxx */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = "WIGApp-CMakeForceLinker.cxx"; path = "build/CMakeFiles/WIGApp-CMakeForceLinker.cxx"; sourceTree = SOURCE_ROOT; };
+		4930A6FBFC1A4FFA8A1E2748 /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/D3D9MetalTranslator.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = D3D9MetalTranslator.h; path = D3D9MetalTranslator/D3D9MetalTranslator.h; sourceTree = SOURCE_ROOT; };
+		6EF91FAC25C744F599A77F3C /* /Users/runner/work/WIG/WIG/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		81A0C773620E4153AC6FEC54 /* /Users/runner/work/WIG/WIG/WIGApp/WIG-Bridging-Header.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = "WIG-Bridging-Header.h"; path = "WIGApp/WIG-Bridging-Header.h"; sourceTree = SOURCE_ROOT; };
+		902143CBB300462BBA1590FE /* /Users/runner/work/WIG/WIG/WIGApp/Base.lproj/Main.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = Main.storyboard; path = WIGApp/Base.lproj/Main.storyboard; sourceTree = SOURCE_ROOT; };
+		91B43BA8D68A425F87CDA3CD /* DX9Cube */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libDX9Cube.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		96D81806BEBD4F8A8B6CB1ED /* /Users/runner/work/WIG/WIG/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		97211FE6D2B94A05AECE7D54 /* /Users/runner/work/WIG/WIG/DX9Cube/DX9Cube.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DX9Cube.cpp; path = DX9Cube/DX9Cube.cpp; sourceTree = SOURCE_ROOT; };
+		9E88CAE9BE0E4DD79E261A6A /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/D3D9MetalTranslator.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = D3D9MetalTranslator.cpp; path = D3D9MetalTranslator/D3D9MetalTranslator.cpp; sourceTree = SOURCE_ROOT; };
+		B02C4EB4808B49CBBCDF0982 /* D3D9MetalTranslator */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libD3D9MetalTranslator.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		E644CECFAE57428C916B5957 /* /Users/runner/work/WIG/WIG/DX9Cube/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = DX9Cube/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		EB08EAEF475C4588ADD907FB /* /Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/CMakeFiles/D3D9MetalTranslator.dir/Info.plist */ = {isa = PBXFileReference; explicitFileType = sourcecode.text.plist; fileEncoding = 4; name = Info.plist; path = build/D3D9MetalTranslator/CMakeFiles/D3D9MetalTranslator.dir/Info.plist; sourceTree = SOURCE_ROOT; };
+		FAC4CF7916AA4B12B78690F4 /* WIGApp */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = WIGApp; sourceTree = BUILT_PRODUCTS_DIR; };
+		FDE9889F01224766B0347A40 /* /Users/runner/work/WIG/WIG/DX9Cube/DX9Cube.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = DX9Cube.h; path = DX9Cube/DX9Cube.h; sourceTree = SOURCE_ROOT; };
+		FFBEF82EA4854B459E2DFE3B /* /Users/runner/work/WIG/WIG/WIGApp/AppDelegate.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; fileEncoding = 4; name = AppDelegate.swift; path = WIGApp/AppDelegate.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D4D1204C5EC94242A1F87366 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D735D328576A422CA4998A65 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB3D30D03A947F4ADA56E93 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		12B025A1F1D248599EF8503B = {
+			isa = PBXGroup;
+			children = (
+				704EFC7E418A421288F64F64 /* ALL_BUILD */,
+				A119A6DC64674D76A41E2C1F /* D3D9MetalTranslator */,
+				A0288A40B7C34C8291D9FC59 /* DX9Cube */,
+				748B2D113D2645688602A029 /* WIGApp */,
+				59993C092D6C4A9C906348DD /* Products */,
+				5F40FD8814FE489482F0791E /* Frameworks */,
+				618E720FC58349B4990BA942 /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		16C54A0FA93A4638AA6381A6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				EB08EAEF475C4588ADD907FB /* /Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/CMakeFiles/D3D9MetalTranslator.dir/Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		319E33FDD3854B99A0C39F5A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				902143CBB300462BBA1590FE /* /Users/runner/work/WIG/WIG/WIGApp/Base.lproj/Main.storyboard */,
+				04A67F6A836447CBBA89D8B2 /* /Users/runner/work/WIG/WIG/WIGApp/Info.plist */,
+				210EDB904293494DBCC2C3B5 /* /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp.dir/Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		33F3243AD1254F02B7939934 /* Header Files */ = {
+			isa = PBXGroup;
+			children = (
+				FDE9889F01224766B0347A40 /* /Users/runner/work/WIG/WIG/DX9Cube/DX9Cube.h */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+		413318A9EDD94F0EADF64922 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				3BCD58E39B724ACE96281B17 /* /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp-CMakeForceLinker.cxx */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		549BB4FDCEBC40BC9BF53DBB /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				9E88CAE9BE0E4DD79E261A6A /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/D3D9MetalTranslator.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		59993C092D6C4A9C906348DD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B02C4EB4808B49CBBCDF0982 /* D3D9MetalTranslator */,
+				91B43BA8D68A425F87CDA3CD /* DX9Cube */,
+				FAC4CF7916AA4B12B78690F4 /* WIGApp */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5F40FD8814FE489482F0791E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		618E720FC58349B4990BA942 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		6F17710A4E3F4D6D85542CD3 /* Header Files */ = {
+			isa = PBXGroup;
+			children = (
+				4930A6FBFC1A4FFA8A1E2748 /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/D3D9MetalTranslator.h */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+		704EFC7E418A421288F64F64 /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				9D648681457646CA8C98BD78 /* CMake Rules */,
+				96D81806BEBD4F8A8B6CB1ED /* /Users/runner/work/WIG/WIG/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		748B2D113D2645688602A029 /* WIGApp */ = {
+			isa = PBXGroup;
+			children = (
+				CFD41135C70D4701A5B7F83C /* Header Files */,
+				319E33FDD3854B99A0C39F5A /* Resources */,
+				413318A9EDD94F0EADF64922 /* Source Files */,
+				6EF91FAC25C744F599A77F3C /* /Users/runner/work/WIG/WIG/CMakeLists.txt */,
+				FFBEF82EA4854B459E2DFE3B /* /Users/runner/work/WIG/WIG/WIGApp/AppDelegate.swift */,
+				2BF2948DB96D467A837C2B62 /* /Users/runner/work/WIG/WIG/WIGApp/ViewController.swift */,
+			);
+			name = WIGApp;
+			sourceTree = "<group>";
+		};
+		957B0D8462754981A5C2F192 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0659BE51E1C9467F8A7DB635 /* /Users/runner/work/WIG/WIG/build/DX9Cube/CMakeFiles/DX9Cube.dir/Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		9D648681457646CA8C98BD78 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		A0288A40B7C34C8291D9FC59 /* DX9Cube */ = {
+			isa = PBXGroup;
+			children = (
+				33F3243AD1254F02B7939934 /* Header Files */,
+				957B0D8462754981A5C2F192 /* Resources */,
+				B3724AF7B9CF4620B357D92C /* Source Files */,
+				E644CECFAE57428C916B5957 /* /Users/runner/work/WIG/WIG/DX9Cube/CMakeLists.txt */,
+			);
+			name = DX9Cube;
+			sourceTree = "<group>";
+		};
+		A119A6DC64674D76A41E2C1F /* D3D9MetalTranslator */ = {
+			isa = PBXGroup;
+			children = (
+				6F17710A4E3F4D6D85542CD3 /* Header Files */,
+				16C54A0FA93A4638AA6381A6 /* Resources */,
+				549BB4FDCEBC40BC9BF53DBB /* Source Files */,
+				070F54B5FD42422BBB69A1B2 /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/CMakeLists.txt */,
+			);
+			name = D3D9MetalTranslator;
+			sourceTree = "<group>";
+		};
+		B3724AF7B9CF4620B357D92C /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				97211FE6D2B94A05AECE7D54 /* /Users/runner/work/WIG/WIG/DX9Cube/DX9Cube.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		CFD41135C70D4701A5B7F83C /* Header Files */ = {
+			isa = PBXGroup;
+			children = (
+				81A0C773620E4153AC6FEC54 /* /Users/runner/work/WIG/WIG/WIGApp/WIG-Bridging-Header.h */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0372F120D6678F051B142498 /* DX9Cube */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5E2307188FCC472688B31D49 /* Build configuration list for PBXNativeTarget "DX9Cube" */;
+			buildPhases = (
+				FEA205DB1DD647ABAD0CAFB5 /* Sources */,
+				D735D328576A422CA4998A65 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DAEE19078E2C4FF4A4E9DFB2 /* PBXTargetDependency */,
+			);
+			name = DX9Cube;
+			productName = DX9Cube;
+			productReference = 91B43BA8D68A425F87CDA3CD /* DX9Cube */;
+			productType = "com.apple.product-type.library.static";
+		};
+		AC857F98A52C74B9856D35BD /* WIGApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74A16D1C10EE40DCB54E49D2 /* Build configuration list for PBXNativeTarget "WIGApp" */;
+			buildPhases = (
+				42A1EAED61574C14BC532E5D /* Sources */,
+				DAB3D30D03A947F4ADA56E93 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C37B10D47A934C7B85010A49 /* PBXTargetDependency */,
+				143DF0A9F9F946A89F638D27 /* PBXTargetDependency */,
+				77D3BE3379CD44F1B3290DDC /* PBXTargetDependency */,
+			);
+			name = WIGApp;
+			productName = WIGApp;
+			productReference = FAC4CF7916AA4B12B78690F4 /* WIGApp */;
+			productType = "com.apple.product-type.application";
+		};
+		D9C05FFA1E61243195622BA8 /* D3D9MetalTranslator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 97C0AFF66C3A4AE590B75AF5 /* Build configuration list for PBXNativeTarget "D3D9MetalTranslator" */;
+			buildPhases = (
+				C6BD9552EC634F7C8ED5C0D3 /* Sources */,
+				D4D1204C5EC94242A1F87366 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6F2695988581448AB739C90C /* PBXTargetDependency */,
+			);
+			name = D3D9MetalTranslator;
+			productName = D3D9MetalTranslator;
+			productReference = B02C4EB4808B49CBBCDF0982 /* D3D9MetalTranslator */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B9EF48711BE748589C6712E2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1640;
+			};
+			buildConfigurationList = 18DAFB84E3604A9398B60A16 /* Build configuration list for PBXProject "WIGApp" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				3185CD4AB7204CB2A9BF5467 /* Debug */,
+				65EE7D515E1543DD90EAE6B0 /* Release */,
+				A08D931F4EBC451A8607E9F7 /* MinSizeRel */,
+				89574D626A9E4F4A8FA19F21 /* RelWithDebInfo */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = 12B025A1F1D248599EF8503B;
+			projectDirPath = /Users/runner/work/WIG/WIG;
+			projectRoot = "";
+			targets = (
+				DE37DB3471CF9FCE0D1D6559 /* ALL_BUILD */,
+				D9C05FFA1E61243195622BA8 /* D3D9MetalTranslator */,
+				0372F120D6678F051B142498 /* DX9Cube */,
+				AC857F98A52C74B9856D35BD /* WIGApp */,
+				DADE6BEA6D54E5F305ACD406 /* ZERO_CHECK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		749EBFDEBC572CCFE60EF4BA /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+/Users/runner/work/WIG/WIG/build/CMakeFiles/ZERO_CHECK			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/runner/work/WIG/WIG/build
+  make -f /Users/runner/work/WIG/WIG/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/runner/work/WIG/WIG/build
+  make -f /Users/runner/work/WIG/WIG/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/runner/work/WIG/WIG/build
+  make -f /Users/runner/work/WIG/WIG/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/runner/work/WIG/WIG/build
+  make -f /Users/runner/work/WIG/WIG/build/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		D0911B3BA6E85AA7EDF0358A /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+/Users/runner/work/WIG/WIG/build/CMakeFiles/ALL_BUILD			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/runner/work/WIG/WIG/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/runner/work/WIG/WIG/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/runner/work/WIG/WIG/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/runner/work/WIG/WIG/build
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		42A1EAED61574C14BC532E5D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				11280D000AAD4204AE2F2B9D /* /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp-CMakeForceLinker.cxx */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6BD9552EC634F7C8ED5C0D3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A35A222B4A946248787002E /* /Users/runner/work/WIG/WIG/D3D9MetalTranslator/D3D9MetalTranslator.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEA205DB1DD647ABAD0CAFB5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65419ACF246A4DEA85F5F79A /* /Users/runner/work/WIG/WIG/DX9Cube/DX9Cube.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		143DF0A9F9F946A89F638D27 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D9C05FFA1E61243195622BA8 /* D3D9MetalTranslator */;
+			targetProxy = 4E21DD6E444A47E0957514E7 /* PBXContainerItemProxy */;
+		};
+		3999CD6FE6EA4CA69E005806 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D9C05FFA1E61243195622BA8 /* D3D9MetalTranslator */;
+			targetProxy = 63D64AE9CC1944CE951C092C /* PBXContainerItemProxy */;
+		};
+		6F2695988581448AB739C90C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DADE6BEA6D54E5F305ACD406 /* ZERO_CHECK */;
+			targetProxy = 5BF8406EF72B49A49ADA03EB /* PBXContainerItemProxy */;
+		};
+		77D3BE3379CD44F1B3290DDC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DADE6BEA6D54E5F305ACD406 /* ZERO_CHECK */;
+			targetProxy = B9EBEE8E6F844B2AACC1D323 /* PBXContainerItemProxy */;
+		};
+		9EB6F7EC914A42288652CDFC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DADE6BEA6D54E5F305ACD406 /* ZERO_CHECK */;
+			targetProxy = 17F0F5960775423D9F348659 /* PBXContainerItemProxy */;
+		};
+		AF92652B6B3442E98B07B0A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC857F98A52C74B9856D35BD /* WIGApp */;
+			targetProxy = E8857E2172674242BC1EF63B /* PBXContainerItemProxy */;
+		};
+		BA790936D95E463D9F156AA6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0372F120D6678F051B142498 /* DX9Cube */;
+			targetProxy = 7C956438E2494563B23965F0 /* PBXContainerItemProxy */;
+		};
+		C37B10D47A934C7B85010A49 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0372F120D6678F051B142498 /* DX9Cube */;
+			targetProxy = 9DBA1647BBBE4BF9BC0AE223 /* PBXContainerItemProxy */;
+		};
+		DAEE19078E2C4FF4A4E9DFB2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DADE6BEA6D54E5F305ACD406 /* ZERO_CHECK */;
+			targetProxy = F0BDFFACE6D744D59012BEC0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0CCFE1E18EA0467F986CB4E1 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		18E50B73C0EA4FA6AC618DA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/DX9Cube/Debug${EFFECTIVE_PLATFORM_NAME}";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/DX9Cube,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = "   ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = DX9Cube;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/DX9Cube.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		19BB66F5F5F642E7B66772D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/Debug${EFFECTIVE_PLATFORM_NAME}";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/D3D9MetalTranslator,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = "   ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = D3D9MetalTranslator;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/D3D9MetalTranslator.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		2271F8ED0C174C9AA1379D3D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		2CA23F1E21DF42C19D3895C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		33F0B68317B141C18AF520B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		56DF2BA411D74A68AC2D121D /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		69231FFCF0674878AF822A74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/Release${EFFECTIVE_PLATFORM_NAME}";
+				DEVELOPMENT_TEAM = "";
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/DX9Cube,/Users/runner/work/WIG/WIG/D3D9MetalTranslator,"$(inherited)");
+				INFOPLIST_FILE = /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp.dir/Info.plist;
+				INSTALL_PATH = "";
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG ";
+				OTHER_LDFLAGS = (" -Wl,-headerpad_max_install_names","/Users/runner/work/WIG/WIG/build/DX9Cube/Release${EFFECTIVE_PLATFORM_NAME}/libDX9Cube.a","/Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/Release${EFFECTIVE_PLATFORM_NAME}/libD3D9MetalTranslator.a","-framework Foundation -framework Metal -framework MetalKit -framework UIKit","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WIGApp;
+				PRODUCT_NAME = WIGApp;
+				SECTORDER_FLAGS = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "/Users/runner/work/WIG/WIG/WIGApp/WIG-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/WIGApp.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		6E1A21A1BA464427878E7017 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/MinSizeRel${EFFECTIVE_PLATFORM_NAME}";
+				DEVELOPMENT_TEAM = "";
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/DX9Cube,/Users/runner/work/WIG/WIG/D3D9MetalTranslator,"$(inherited)");
+				INFOPLIST_FILE = /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp.dir/Info.plist;
+				INSTALL_PATH = "";
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG ";
+				OTHER_LDFLAGS = (" -Wl,-headerpad_max_install_names","/Users/runner/work/WIG/WIG/build/DX9Cube/MinSizeRel${EFFECTIVE_PLATFORM_NAME}/libDX9Cube.a","/Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/MinSizeRel${EFFECTIVE_PLATFORM_NAME}/libD3D9MetalTranslator.a","-framework Foundation -framework Metal -framework MetalKit -framework UIKit","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WIGApp;
+				PRODUCT_NAME = WIGApp;
+				SECTORDER_FLAGS = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "/Users/runner/work/WIG/WIG/WIGApp/WIG-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/WIGApp.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		7A624BA277524F1D95BF5198 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/runner/work/WIG/WIG/build/build;
+			};
+			name = MinSizeRel;
+		};
+		9C8A00C01C794CF79F9F01CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/Debug${EFFECTIVE_PLATFORM_NAME}";
+				DEVELOPMENT_TEAM = "";
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/DX9Cube,/Users/runner/work/WIG/WIG/D3D9MetalTranslator,"$(inherited)");
+				INFOPLIST_FILE = /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp.dir/Info.plist;
+				INSTALL_PATH = "";
+				OTHER_CPLUSPLUSFLAGS = "   ";
+				OTHER_LDFLAGS = (" -Wl,-headerpad_max_install_names","/Users/runner/work/WIG/WIG/build/DX9Cube/Debug${EFFECTIVE_PLATFORM_NAME}/libDX9Cube.a","/Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/Debug${EFFECTIVE_PLATFORM_NAME}/libD3D9MetalTranslator.a","-framework Foundation -framework Metal -framework MetalKit -framework UIKit","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WIGApp;
+				PRODUCT_NAME = WIGApp;
+				SECTORDER_FLAGS = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "/Users/runner/work/WIG/WIG/WIGApp/WIG-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/WIGApp.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		9EC1F21924B14AFDBBB32EB8 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/runner/work/WIG/WIG/build/build;
+			};
+			name = RelWithDebInfo;
+		};
+		A99D6EA329EC4336844090F2 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/DX9Cube/MinSizeRel${EFFECTIVE_PLATFORM_NAME}";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/DX9Cube,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = DX9Cube;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/DX9Cube.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		B2B42731ECE44B8C9254242B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		C2C4E8DDF19B4626A5C67466 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/RelWithDebInfo${EFFECTIVE_PLATFORM_NAME}";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/D3D9MetalTranslator,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = "       -DNDEBUG ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = D3D9MetalTranslator;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/D3D9MetalTranslator.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		C8FDE8A47ABE409D864CCB59 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/runner/work/WIG/WIG/build/build;
+			};
+			name = Release;
+		};
+		CDCCDB317C874548B6C0D8BF /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		D47D75F64128455F97098E1F /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/MinSizeRel${EFFECTIVE_PLATFORM_NAME}";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/D3D9MetalTranslator,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = D3D9MetalTranslator;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/D3D9MetalTranslator.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		DAD043041EA542D19844529A /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/DX9Cube/RelWithDebInfo${EFFECTIVE_PLATFORM_NAME}";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/DX9Cube,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = "       -DNDEBUG ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = DX9Cube;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/DX9Cube.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		DC7A88C44FED469582D16E28 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/Release${EFFECTIVE_PLATFORM_NAME}";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/D3D9MetalTranslator,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = D3D9MetalTranslator;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/D3D9MetalTranslator.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		ECA09F814A0649D6ADAC89DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk;
+				SYMROOT = /Users/runner/work/WIG/WIG/build/build;
+			};
+			name = Debug;
+		};
+		F3E5DA552B19405F9E71BC88 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/DX9Cube/Release${EFFECTIVE_PLATFORM_NAME}";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/DX9Cube,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = DX9Cube;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/DX9Cube.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		F73B5742D0B24BB2BDF7E27D /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		F8CE5F1A508C4406B5BAD38F /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/runner/work/WIG/WIG/build/RelWithDebInfo${EFFECTIVE_PLATFORM_NAME}";
+				DEVELOPMENT_TEAM = "";
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/runner/work/WIG/WIG/DX9Cube,/Users/runner/work/WIG/WIG/D3D9MetalTranslator,"$(inherited)");
+				INFOPLIST_FILE = /Users/runner/work/WIG/WIG/build/CMakeFiles/WIGApp.dir/Info.plist;
+				INSTALL_PATH = "";
+				OTHER_CPLUSPLUSFLAGS = "       -DNDEBUG ";
+				OTHER_LDFLAGS = (" -Wl,-headerpad_max_install_names","/Users/runner/work/WIG/WIG/build/DX9Cube/RelWithDebInfo${EFFECTIVE_PLATFORM_NAME}/libDX9Cube.a","/Users/runner/work/WIG/WIG/build/D3D9MetalTranslator/RelWithDebInfo${EFFECTIVE_PLATFORM_NAME}/libD3D9MetalTranslator.a","-framework Foundation -framework Metal -framework MetalKit -framework UIKit","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WIGApp;
+				PRODUCT_NAME = WIGApp;
+				SECTORDER_FLAGS = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "/Users/runner/work/WIG/WIG/WIGApp/WIG-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_TEMP_DIR = "/Users/runner/work/WIG/WIG/build/build/WIGApp.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		18DAFB84E3604A9398B60A16 /* Build configuration list for PBXProject "WIGApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECA09F814A0649D6ADAC89DA /* Debug */,
+				C8FDE8A47ABE409D864CCB59 /* Release */,
+				7A624BA277524F1D95BF5198 /* MinSizeRel */,
+				9EC1F21924B14AFDBBB32EB8 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5E2307188FCC472688B31D49 /* Build configuration list for PBXNativeTarget "DX9Cube" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18E50B73C0EA4FA6AC618DA7 /* Debug */,
+				F3E5DA552B19405F9E71BC88 /* Release */,
+				A99D6EA329EC4336844090F2 /* MinSizeRel */,
+				DAD043041EA542D19844529A /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		74A16D1C10EE40DCB54E49D2 /* Build configuration list for PBXNativeTarget "WIGApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C8A00C01C794CF79F9F01CB /* Debug */,
+				69231FFCF0674878AF822A74 /* Release */,
+				6E1A21A1BA464427878E7017 /* MinSizeRel */,
+				F8CE5F1A508C4406B5BAD38F /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		825948F5C53C4D9FB2A248E2 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2B42731ECE44B8C9254242B /* Debug */,
+				33F0B68317B141C18AF520B5 /* Release */,
+				56DF2BA411D74A68AC2D121D /* MinSizeRel */,
+				0CCFE1E18EA0467F986CB4E1 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		97C0AFF66C3A4AE590B75AF5 /* Build configuration list for PBXNativeTarget "D3D9MetalTranslator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19BB66F5F5F642E7B66772D2 /* Debug */,
+				DC7A88C44FED469582D16E28 /* Release */,
+				D47D75F64128455F97098E1F /* MinSizeRel */,
+				C2C4E8DDF19B4626A5C67466 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FD0FBD9292AD4D03883756DF /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CA23F1E21DF42C19D3895C3 /* Debug */,
+				2271F8ED0C174C9AA1379D3D /* Release */,
+				CDCCDB317C874548B6C0D8BF /* MinSizeRel */,
+				F73B5742D0B24BB2BDF7E27D /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B9EF48711BE748589C6712E2 /* Project object */;
+}

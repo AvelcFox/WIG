@@ -39,6 +39,8 @@ set_target_properties(WIGApp PROPERTIES
     XCODE_ATTRIBUTE_DEVELOPMENT_TEAM "" # Можно оставить пустым
     XCODE_ATTRIBUTE_PRODUCT_BUNDLE_IDENTIFIER "com.example.WIGApp"
     XCODE_ATTRIBUTE_SWIFT_OBJC_BRIDGING_HEADER "${CMAKE_CURRENT_SOURCE_DIR}/WIGApp/WIG-Bridging-Header.h"
+    XCODE_ATTRIBUTE_IPHONEOS_DEPLOYMENT_TARGET "15.0"
+    XCODE_ATTRIBUTE_SDKROOT "iphoneos"
 )
 
 # Добавляем фреймворки, необходимые для Metal и UIKit
