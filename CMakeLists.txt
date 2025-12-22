@@ -1,29 +1,40 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(WIGApp LANGUAGES C CXX OBJC OBJCXX)
+project(WIGApp LANGUAGES CXX OBJCXX SWIFT)
 
 # === Подпроекты ===
 add_subdirectory(DX9Cube)
-add_subdirectory(d3d9Metaltranslator)
+add_subdirectory(D3D9MetalTranslator)
 
 # === Основной iOS таргет ===
 file(GLOB_RECURSE WIGAPP_SOURCES
+    "WIGApp/*.swift"
     "WIGApp/*.m"
     "WIGApp/*.mm"
     "WIGApp/*.h"
 )
 
-add_executable(WIGApp ${WIGAPP_SOURCES})
+set(WIGAPP_RESOURCES
+    WIGApp/Base.lproj/Main.storyboard
+    WIGApp/Info.plist
+)
+
+add_executable(WIGApp MACOSX_BUNDLE ${WIGAPP_SOURCES} ${WIGAPP_RESOURCES})
 
 # Подключаем библиотеки
 target_link_libraries(WIGApp
     PRIVATE DX9Cube
-    PRIVATE d3d9Metaltranslator
+    PRIVATE D3D9MetalTranslator
 )
 
-# Указываем, что это iOS проект
+# Указываем, что это iOS проект и настраиваем его
 set_target_properties(WIGApp PROPERTIES
-    MACOSX_BUNDLE YES
+    MACOSX_BUNDLE_INFO_PLIST ${CMAKE_CURRENT_SOURCE_DIR}/WIGApp/Info.plist
     XCODE_ATTRIBUTE_TARGETED_DEVICE_FAMILY "1,2"
-    XCODE_ATTRIBUTE_DEVELOPMENT_TEAM "YOUR_TEAM_ID" # Можно оставить пустым для сборки в Actions
+    XCODE_ATTRIBUTE_DEVELOPMENT_TEAM "" # Можно оставить пустым
+    XCODE_ATTRIBUTE_PRODUCT_BUNDLE_IDENTIFIER "com.example.WIGApp"
+    XCODE_ATTRIBUTE_SWIFT_OBJC_BRIDGING_HEADER "${CMAKE_CURRENT_SOURCE_DIR}/WIGApp/WIG-Bridging-Header.h"
 )
+
+# Добавляем фреймворки, необходимые для Metal и UIKit
+target_link_libraries(WIGApp PRIVATE "-framework Foundation -framework Metal -framework MetalKit -framework UIKit")

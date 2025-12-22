@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+*.a
+*.o
+*.so
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# User-specific files
+*.user
+.DS_Store
