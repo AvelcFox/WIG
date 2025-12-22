@@ -1,26 +1,39 @@
-name: Build WIG POC
+name: Generate Xcode Project (Manual)
 
 on:
   workflow_dispatch:
 
 jobs:
-  build-for-simulator:
+  generate-xcode:
     runs-on: macos-latest
 
     steps:
-    - name: Checkout repository
-      uses: actions/checkout@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-    - name: Select latest Xcode
-      uses: maxim-lobanov/setup-xcode@v1
-      with:
-        xcode-version: 'latest-stable'
+      - name: Set up CMake
+        run: |
+          brew install cmake
 
-    - name: Build for iOS Simulator
-      run: |
-        xcodebuild build \
-          -project WIG.xcodeproj \
-          -scheme WIG \
-          -sdk iphonesimulator \
-          -destination 'platform=iOS Simulator,name=iPhone 15 Pro' \
-          CODE_SIGNING_ALLOWED=NO
+      - name: Configure Xcode project
+        run: |
+          rm -rf build
+          mkdir build
+          cd build
+          cmake -G "Xcode" ..
+
+      - name: List build folder
+        run: |
+          cd build
+          ls -R
+
+      - name: Zip generated project
+        run: |
+          cd build
+          zip -r WIG-XcodeProject.zip *.xcodeproj
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: WIG-XcodeProject
+          path: build/WIG-XcodeProject.zip
