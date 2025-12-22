@@ -1,0 +1,26 @@
+name: Build WIG POC
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-for-simulator:
+    runs-on: macos-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+
+    - name: Select latest Xcode
+      uses: maxim-lobanov/setup-xcode@v1
+      with:
+        xcode-version: 'latest-stable'
+
+    - name: Build for iOS Simulator
+      run: |
+        xcodebuild build \
+          -project WIG.xcodeproj \
+          -scheme WIG \
+          -sdk iphonesimulator \
+          -destination 'platform=iOS Simulator,name=iPhone 15 Pro' \
+          CODE_SIGNING_ALLOWED=NO
