@@ -5,7 +5,7 @@ set(CMAKE_OSX_DEPLOYMENT_TARGET 15.0)
 set(CMAKE_OSX_ARCHITECTURES arm64)
 set(CMAKE_OSX_SYSROOT /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk)
 
-project(WIGApp LANGUAGES CXX OBJCXX)
+project(WIGApp LANGUAGES CXX OBJCXX Swift)
 
 # === Подпроекты ===
 add_subdirectory(DX9Cube)
